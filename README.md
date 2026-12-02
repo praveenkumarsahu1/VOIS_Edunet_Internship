@@ -1,359 +1,216 @@
-# 🌾 Seasonal Agriculture Performance Analysis
+# VOIS – Edunet Foundation | Data Analytics Internship Portfolio
 
-## 📌 Project Overview
+![Python](https://img.shields.io/badge/Python-Data%20Analytics-3776AB?logo=python&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebooks-F9AB00?logo=googlecolab&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?logo=numpy)
+![EDA](https://img.shields.io/badge/Focus-Exploratory%20Data%20Analysis-0d9488)
 
-Agriculture plays a vital role in the economy, and its performance is influenced by multiple factors such as seasonal variations, environmental conditions, farming practices, resource utilization, geographical location, and economic conditions.
+## Overview
 
-This project focuses on analyzing agricultural performance using data analytics techniques. The objective is to transform raw agricultural data into meaningful insights by identifying patterns, trends, relationships, and variations across different seasons, crops, regions, and farming conditions.
+This repository brings together data analytics exercises and projects associated with the VOIS–Edunet Foundation internship. It demonstrates the process of transforming raw datasets into meaningful insights through data cleaning, exploratory data analysis (EDA), feature engineering, statistical analysis and visualization.
 
-The project performs an end-to-end exploratory and analytical study of agricultural data to understand the factors associated with crop productivity, production, resource efficiency, revenue, and profitability.
+The projects explore agriculture, healthcare, automobile markets and human resources, using Python and Google Colab/Jupyter notebooks.
 
----
+## Objectives
 
-## 🎯 Problem Statement
+- Understand dataset structure and assess data quality.
+- Handle missing values, duplicate records and outliers appropriately.
+- Apply descriptive statistics and feature engineering.
+- Identify patterns and relationships using visualizations and statistical methods.
+- Generate interpretable findings that support data-informed decisions.
+- Document and communicate analytical results.
 
-Agricultural performance varies significantly due to changes in seasons, environmental conditions, soil characteristics, irrigation methods, resource utilization, and farming practices. However, raw agricultural datasets do not directly reveal meaningful patterns or relationships between these factors.
+## Project portfolio
 
-The problem addressed in this project is to analyze seasonal agricultural performance and investigate how different environmental, geographical, operational, and economic factors influence agricultural productivity and profitability.
+| Project | Domain | Dataset dimensions | Source |
+|---|---|---|---|
+| Seasonal Agriculture Performance Analysis | Agriculture | 4,000 × 28 | [Notebook](Seasonal_Agriculture_Performance_Analysis.ipynb) |
+| Healthcare Analytics for Doctor Visits | Healthcare | 5,190 × 12 (cleaned) | [Notebook](Healthcare_Analytics_for_Doctor_Visits.ipynb) |
+| Car Market Trends Analysis with Car Dekho Data | Automobile | 301 × 9 (raw) | [Notebook](Car_Market_Trends_Analysis_with_Car_Dekho_Data.ipynb) |
+| Employee Attrition Analysis | Human resources | 1,480 × 38 (raw) | [Notebook](Attrition%20Analysis_DA%20%282%29.ipynb) |
+| Crop Recommendation Analysis | Agriculture | 2,200 × 8 | [Python script](crop_recomondation_analysis_ipynb.py) |
 
-Using data analytics and visualization techniques, this project aims to uncover important seasonal patterns, identify relationships between variables, compare crop and regional performance, and generate meaningful insights to support data-driven agricultural planning.
+### 1. Seasonal Agriculture Performance Analysis
 
----
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveenkumarsahu1/VOIS_Edunet_Internship/blob/main/Seasonal_Agriculture_Performance_Analysis.ipynb)
 
-## 🎯 Project Objectives
+**Objective:** Analyze agricultural productivity, resource utilization and economic performance across seasons, crops and geographical regions.
 
-The main objectives of this project are:
+**Analysis performed:**
+- Data quality checks and feature engineering for water efficiency, land productivity, fertilizer efficiency and profitability.
+- Seasonal yield and production comparisons, crop-by-season heatmaps and state-wise performance.
+- Rainfall, temperature and yield relationships; irrigation and resource efficiency analysis.
+- Revenue, cost, profit and correlation analysis; IQR outlier detection and one-way ANOVA.
+- KPI summary and automated insight generation.
 
-* Analyze agricultural performance across different seasons.
-* Identify seasonal variations in crop yield and production.
-* Compare the performance of different crops.
-* Analyze the relationship between environmental factors and crop yield.
-* Evaluate geographical variations in agricultural performance.
-* Analyze irrigation methods and resource utilization.
-* Examine economic factors such as revenue and profit.
-* Identify correlations between agricultural variables.
-* Detect unusual patterns and outliers in the dataset.
-* Generate meaningful insights through data visualization.
+**Recorded findings:** Kharif had the highest average yield, average profit and water efficiency; sugarcane had the highest average yield and profit among crops; Punjab had the highest average yield among states. The seasonal yield ANOVA returned p = 0.2137, so the analysis did not establish a statistically significant difference at the 5% level.
 
----
+**Dataset:** [Seasonal agriculture CSV](seasonal_agriculture_performance_dataset%20%282%29.csv)
 
-## 📊 Dataset Information
+### 2. Healthcare Analytics for Doctor Visits
 
-The Seasonal Agriculture Performance Dataset contains information related to agricultural activities, environmental conditions, farming practices, production metrics, resource utilization, and economic performance.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveenkumarsahu1/VOIS_Edunet_Internship/blob/main/Healthcare_Analytics_for_Doctor_Visits.ipynb)
 
-### Key Features Analyzed
+**Objective:** Explore how demographic characteristics, illness, chronic conditions and healthcare coverage relate to recorded doctor visits.
 
-| Category             | Variables                           |
-| -------------------- | ----------------------------------- |
-| 🌦️ Seasonal         | Season                              |
-| 🌱 Crop Information  | Crop Type                           |
-| 📍 Geographical      | State, District                     |
-| 🌧️ Environmental    | Rainfall, Temperature, Humidity     |
-| 🧪 Soil              | Soil Moisture, Soil pH              |
-| 🚜 Farming Practices | Irrigation Method, Fertilizer Usage |
-| 💧 Resources         | Water Usage                         |
-| 📈 Productivity      | Crop Yield, Production              |
-| 💰 Economic          | Revenue, Cost, Profit               |
+**Analysis performed:** Visit distribution, gender and illness comparisons, chronic condition and insurance analysis, age/income quartiles, correlation heatmap, visit-status visualization and overall dashboard. The notebook also contains code to export cleaned data, Excel results, insights and presentation visualizations.
 
----
+| KPI | Recorded result |
+|---|---:|
+| Analyzed records | 5,190 |
+| Total doctor visits | 1,566 |
+| Average visits per record | 0.302 |
+| Records with zero visits | 79.79% |
+| Female average visits | 0.362 |
+| Male average visits | 0.236 |
 
-# 🔄 Project Workflow
+Illness level 5 had the highest observed average visits (0.814). These are descriptive associations, not evidence of causation. The raw healthcare CSV is not included in this repository snapshot.
 
-```text
-                 Raw Dataset
-                      │
-                      ▼
-              Data Understanding
-                      │
-                      ▼
-            Data Cleaning & Processing
-                      │
-                      ▼
-             Exploratory Data Analysis
-                      │
-          ┌───────────┼───────────┐
-          ▼           ▼           ▼
-      Seasonal      Crop      Environmental
-      Analysis     Analysis     Analysis
-          │           │           │
-          └───────────┼───────────┘
-                      ▼
-              Regional Analysis
-                      │
-                      ▼
-           Resource Efficiency Analysis
-                      │
-                      ▼
-             Economic Performance
-                      │
-                      ▼
-            Correlation & Insights
-                      │
-                      ▼
-          Data-Driven Recommendations
+### 3. Car Market Trends Analysis with Car Dekho Data
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveenkumarsahu1/VOIS_Edunet_Internship/blob/main/Car_Market_Trends_Analysis_with_Car_Dekho_Data.ipynb)
+
+**Objective:** Explore used-car market patterns and factors associated with selling prices.
+
+**Analysis performed:** Duplicate removal (301 to 299 records), car age and depreciation feature engineering, model frequency, selling prices, mileage, fuel type, transmission, seller type, previous owners, year-wise trends and correlation analysis.
+
+**Recorded findings:** Petrol, manual transmission and dealer listings were most common. City was the most frequently listed model; Land Cruiser had the highest average selling price by model. Diesel and automatic vehicles had the highest average prices in their respective comparisons.
+
+The notebook uses 2026 as its reference year for car age. The original Car Dekho CSV is not included in this snapshot.
+
+### 4. Employee Attrition Analysis
+
+**Objective:** Explore employee departures and their distribution across demographic and employment characteristics.
+
+**Analysis performed:** Missing-value imputation, IQR-based capping of monthly income and years at company, duplicate removal, binary attrition indicator and comparisons by gender, education, age group, salary, tenure and department.
+
+**Recorded findings:** 237 departures among 1,470 cleaned records (16.12%). The notebook identifies the 26–35 age group, lower salary slab and Research and Development department as groups with higher departure counts. Counts are not necessarily group-specific attrition rates.
+
+**Dataset:** [Attrition CSV](Attrition_Analytics%20%283%29.csv)
+
+**Attribution:** The notebook identifies Narendra Eluri as its original author (05-09-2024). This credit is retained for the included learning material.
+
+### 5. Crop Recommendation Analysis
+
+**Objective:** Explore soil nutrients and environmental characteristics across crop labels.
+
+**Analysis performed:** Descriptive statistics, missing-value checks, histograms, boxplots, IQR-based phosphorus capping, humidity–temperature scatterplot, soil pH violin plot and nutrient comparisons by crop.
+
+**Dataset:** [Crop recommendation CSV](Crop_recommendation%20%282%29.csv), containing nitrogen, phosphorus, potassium, temperature, humidity, pH, rainfall and crop label.
+
+This script performs exploratory analysis; it does not train or evaluate a crop recommendation model.
+
+## Additional dataset
+
+[Airbnb_Open_Data.xlsx](Airbnb_Open_Data.xlsx) contains listing, host, location, room type, price, review and availability information. It is available for future hospitality analytics; no dedicated Airbnb analysis notebook is included.
+
+## Technologies used
+
+| Technology | Purpose |
+|---|---|
+| Python | Analytical programming |
+| Pandas | Cleaning, grouping, aggregation and tabular analysis |
+| NumPy | Numerical operations and outlier capping |
+| Matplotlib | Charts and static dashboards |
+| Seaborn | Statistical visualizations and heatmaps |
+| SciPy | One-way ANOVA |
+| Plotly | Interactive visualization in the agriculture notebook |
+| Google Colab / Jupyter | Notebook development and execution |
+| OpenPyXL | Excel file support |
+
+## Analytical workflow
+
+```mermaid
+flowchart LR
+    A[Load dataset] --> B[Understand and validate data]
+    B --> C[Clean and preprocess]
+    C --> D[Feature engineering]
+    D --> E[Exploratory analysis]
+    E --> F[Visualization and statistics]
+    F --> G[Insights and reporting]
 ```
 
----
-
-# 🔍 Analysis Performed
-
-## 1️⃣ Seasonal Performance Analysis
-
-Analyzed agricultural performance across different seasons using:
-
-* Average Crop Yield
-* Total Production
-* Revenue
-* Profit
-* Water Usage
-* Environmental conditions
-
-**Key Question:**
-
-> Which season demonstrates better agricultural productivity and economic performance?
-
----
-
-## 2️⃣ Crop Performance Analysis
-
-Compared different crops based on:
-
-* Average Yield
-* Total Production
-* Revenue
-* Profitability
-
-**Key Question:**
-
-> Which crops demonstrate the highest productivity and profitability?
-
----
-
-## 3️⃣ Crop vs Season Analysis
-
-A comparative analysis was performed to understand how the same crops perform under different seasonal conditions.
-
-**Visualization Used:**
-
-* Heatmap
-
-**Key Question:**
-
-> Which crops perform best in specific seasons?
-
----
-
-## 4️⃣ Environmental Impact Analysis
-
-Investigated relationships between crop yield and environmental factors including:
-
-* Rainfall
-* Average Temperature
-* Humidity
-* Soil Moisture
-* Soil pH
-
-**Key Question:**
-
-> Which environmental factors show strong relationships with agricultural productivity?
-
----
-
-## 5️⃣ Regional Performance Analysis
-
-Compared agricultural performance across geographical locations.
-
-### Metrics Analyzed:
-
-* State-wise Yield
-* Production
-* Profitability
-
-**Key Question:**
-
-> How does agricultural performance vary across different geographical regions?
-
----
-
-## 6️⃣ Resource Efficiency Analysis
-
-Analyzed how efficiently agricultural resources are utilized.
-
-### Derived Metrics:
-
-* Water Efficiency
-* Land Productivity
-* Fertilizer Efficiency
-
-**Key Question:**
-
-> Are agricultural resources being utilized efficiently?
-
----
-
-## 7️⃣ Economic Performance Analysis
-
-Analyzed the financial outcomes of agricultural activities.
-
-### Metrics:
-
-* Revenue
-* Production Cost
-* Profit
-* Profit Margin
-
-**Key Question:**
-
-> Does higher agricultural production always result in higher profitability?
-
----
-
-## 8️⃣ Correlation Analysis
-
-Correlation analysis was performed to identify relationships between numerical variables.
-
-This helps identify factors that may have strong positive or negative associations with crop yield and other performance indicators.
-
----
-
-# 📊 Data Visualizations
-
-The project includes the following visualizations:
-
-* 📊 Average Yield by Season
-* 📊 Total Production by Season
-* 💰 Revenue vs Profit by Season
-* 🌱 Average Yield by Crop
-* 💵 Average Profit by Crop
-* 🔥 Crop × Season Performance Heatmap
-* 🌧️ Rainfall vs Crop Yield
-* 🌡️ Temperature vs Crop Yield
-* 🗺️ State-wise Agricultural Performance
-* 💧 Water Usage by Season
-* 🚜 Irrigation Method vs Crop Yield
-* 📈 Production vs Profit
-* 🔗 Correlation Heatmap
-* 📦 Yield Distribution and Outlier Visualization
-
----
-
-# 🛠️ Technologies Used
-
-* **Python**
-* **Google Colab / Jupyter Notebook**
-* **Pandas** – Data manipulation and analysis
-* **NumPy** – Numerical computations
-* **Matplotlib** – Data visualization
-* **Seaborn** – Statistical visualization
-* **Plotly** – Interactive visualizations
-* **Scikit-learn** – Data analytics and preprocessing techniques
-* **CSV** – Dataset format
-
----
-
-# 📁 Project Structure
+## Repository structure
 
 ```text
-Seasonal-Agriculture-Performance-Analysis/
-│
-├── data/
-│   └── seasonal_agriculture_performance_dataset.csv
-│
-├── notebooks/
-│   └── Agriculture_Performance_Analysis.ipynb
-│
-├── visualizations/
-│   ├── seasonal_analysis.png
-│   ├── crop_performance.png
-│   ├── environmental_analysis.png
-│   └── correlation_heatmap.png
-│
-├── README.md
-│
-└── requirements.txt
+VOIS_Edunet_Internship/
+├── Airbnb_Open_Data.xlsx
+├── Attrition Analysis_DA (2).ipynb
+├── Attrition_Analytics (3).csv
+├── Car_Market_Trends_Analysis_with_Car_Dekho_Data.ipynb
+├── Crop_recommendation (2).csv
+├── Healthcare_Analytics_for_Doctor_Visits.ipynb
+├── Praveen_kumar_sahu(STU672b09b03ce211730873776).pptx
+├── Seasonal_Agriculture_Performance_Analysis.ipynb
+├── crop_recomondation_analysis_ipynb.py
+├── seasonal_agriculture_performance_dataset (2).csv
+└── README.md
 ```
 
----
+## Getting started
 
-# 📈 Key Performance Indicators (KPIs)
+### Option 1: Google Colab
 
-The following KPIs are used to evaluate agricultural performance:
+1. Open a notebook using its link above, or upload the notebook to [Google Colab](https://colab.research.google.com/).
+2. Upload the corresponding dataset to the runtime.
+3. Adjust the dataset path in the loading cell if necessary.
+4. Run cells in order.
 
-| KPI               | Description                                 |
-| ----------------- | ------------------------------------------- |
-| Average Yield     | Average crop production per hectare         |
-| Total Production  | Overall agricultural output                 |
-| Total Revenue     | Total income generated                      |
-| Total Profit      | Financial profitability                     |
-| Profit Margin     | Profitability percentage                    |
-| Water Efficiency  | Agricultural output relative to water usage |
-| Land Productivity | Production per unit of land                 |
+### Option 2: Local setup
 
----
+```bash
+git clone https://github.com/praveenkumarsahu1/VOIS_Edunet_Internship.git
+cd VOIS_Edunet_Internship
+python -m pip install pandas numpy matplotlib seaborn scipy plotly openpyxl jupyter
+jupyter notebook
+```
 
-# 💡 Key Insights
+**Dataset path adjustments:**
 
-The analysis aims to identify:
+- Attrition notebook: change `Attrition_Analytics.csv` to `Attrition_Analytics (3).csv`.
+- Crop script: change `/content/Crop_recommendation.csv` to the local path `Crop_recommendation (2).csv` (or the matching Colab path).
+- Seasonal agriculture notebook: use `seasonal_agriculture_performance_dataset (2).csv`.
+- Healthcare and Car Dekho notebooks: obtain the original CSV files separately. Update the Car Dekho hard-coded `/content/` path as needed.
+- The healthcare notebook uses `google.colab.files`; use Colab or replace upload/download calls with local file operations when running locally.
 
-* Best-performing agricultural seasons.
-* Most productive crops.
-* Most profitable crops.
-* High-performing geographical regions.
-* Environmental variables associated with crop yield.
-* Efficient irrigation methods.
-* Seasonal differences in agricultural productivity.
-* Relationships between production and profitability.
-* Opportunities for improving resource utilization.
+Older notebook cells may require minor updates for newer library versions. The repository does not currently include a pinned requirements file.
 
----
+## Visualizations and project presentation
 
-# 🚀 Future Enhancements
+The notebooks contain saved analytical outputs, including bar charts, scatterplots, histograms, boxplots, pie/donut charts, heatmaps and KPI summaries. The healthcare notebook includes an overall dashboard and individual PPT visualization export code.
 
-Future improvements to this project can include:
+[Seasonal Agriculture Performance Analysis – PowerPoint presentation](Praveen_kumar_sahu%28STU672b09b03ce211730873776%29.pptx)
 
-* Machine Learning-based crop yield prediction.
-* Agricultural profit prediction models.
-* Weather-based agricultural forecasting.
-* Advanced time-series analysis.
-* Interactive Power BI dashboard.
-* Real-time weather data integration.
-* Geographic visualization using maps.
-* Recommendation systems for crop selection.
-* Advanced statistical modeling.
+## Skills demonstrated
 
----
+- Data cleaning and preprocessing
+- Exploratory data analysis and descriptive statistics
+- Feature engineering and outlier analysis
+- Statistical hypothesis testing and correlation analysis
+- Data visualization and dashboard design
+- KPI development, insight generation and analytical reporting
 
-# 🎓 Skills Demonstrated
+## Future enhancements
 
-This project demonstrates practical knowledge of:
+- Add reproducible dataset references and a pinned dependency file.
+- Develop interactive dashboards with Streamlit or Power BI.
+- Explore validated predictive models for crop yield, vehicle pricing and employee attrition.
+- Extend the portfolio with Airbnb listing and pricing analysis.
+- Document dataset provenance, limitations and evaluation methods.
 
-* Data Cleaning
-* Data Preprocessing
-* Exploratory Data Analysis
-* Data Visualization
-* Feature Engineering
-* Statistical Analysis
-* Correlation Analysis
-* Business Analytics
-* Insight Generation
-* Data Storytelling
+## Author
+
+**Praveen Kumar Sahu**  
+Methodist College of Engineering & Technology  
+Data Analytics Internship Portfolio
+
+[GitHub Profile](https://github.com/praveenkumarsahu1)
+
+## Acknowledgements
+
+VOIS and Edunet Foundation for the internship learning opportunity, and the original authors and providers of the learning materials and datasets. Dataset licensing and redistribution permissions should be verified before reuse; no repository license is included in this snapshot.
 
 ---
 
-# 📌 Conclusion
-
-This project demonstrates how data analytics can be applied to agricultural data to understand seasonal variations, environmental relationships, crop performance, resource efficiency, and economic outcomes.
-
-By transforming raw data into meaningful visualizations and analytical insights, the project provides a structured approach to understanding complex agricultural performance patterns. The findings can support more informed decision-making and demonstrate the potential of data-driven approaches in agriculture.
-
----
-
-## 👨‍💻 Author
-
-**Praveen**
-
-Aspiring Data Analyst | Python | Data Analytics | Data Visualization
-
----
-
-### ⭐ If you found this project interesting, consider giving the repository a star!
+If you find this repository useful, consider giving it a star.
